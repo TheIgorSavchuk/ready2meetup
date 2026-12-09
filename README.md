@@ -1,1 +1,1 @@
-# ready2meetup is a local event-finding platform with a customer google maps alternative 
+# ready2meetup is a local event-finding platform with a custom google maps alternative 
